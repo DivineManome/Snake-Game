@@ -1,118 +1,53 @@
-# Snake Game
+# AI-Powered Snake
 
-<img width="800" height="789" alt="SnakeGame" src="https://github.com/user-attachments/assets/68044b05-c006-4f6e-8cfe-605db5bc38be" />
+<img width="797" height="856" alt="Alogrithm Snake Game" src="https://github.com/user-attachments/assets/afcca3e5-f0b6-423b-a3e2-19fb114330ed" />
 
-A classic Snake game built in **C++** using **Raylib**.
-
-Control the snake, collect fruit, grow longer, and try to fill the entire board without colliding with yourself or the walls.
+A Snake game made in C++ with raylib, featuring a weighted grid and a temporary AI autopilot.
 
 ## Features
+- Human and AI gameplay
+- Hotzones with tile costs from 1 to 5
+- Score, game over, restart and resizable grid
+- On-screen AI route and countdown
 
-- Grid-based movement
-- Random fruit spawning
-- Snake growth system
-- Self-collision detection
-- Wall collision detection
-- Win condition when the board is filled
-- Automatic restart after game over
-- Built with Raylib
+## Build and run
+Requires C++17 or newer, Visual Studio and [raylib](https://www.raylib.com).
 
-## Controls
-
-| Key | Action |
-|------|--------|
-| ↑ | Move Up |
-| ↓ | Move Down |
-| ← | Move Left |
-| → | Move Right |
-| SHIFT | Fruit Tracker |
-
-## Gameplay
-
-- Collect fruit to grow the snake.
-- Each fruit increases the snake's length by one segment.
-- Hold Left-Shift to see the fastest route towards the fruit
-- Avoid colliding with the walls.
-- Avoid colliding with your own body.
-- Fill the board to win the game.
-
-## Requirements
-
-- C++17 or newer
-- Raylib
-
-## Build Instructions
-
-Clone the repository:
+1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/snake-game.git
+git clone https://github.com/DivineManome/snake-game.git
 ```
 
-Open the project in Visual Studio and build normally.
+2. Open the project in Visual Studio.
+3. Build and run.
 
-## Project Structure
+## Controls
+| Key | Action |
+|---|---|
+| Arrow keys | Move |
+| Left Shift | Show route |
+| G | Change grid size |
+| Space | Pause |
 
-```
-.
-├── Snake.cpp
-├── Snake.h
-├── Piece.h
-├── Line.h
-├── Resources/
-└── README.md
-```
+## AI power-up
+Eating the "AI" fruit gives the AI control for 10 seconds. Eating another resets the timer. Control then returns to the player.
 
-## Technical Details
+## Pathfinding
+The AI uses **Dijkstra's algorithm** because it finds the lowest-cost route on a weighted grid.
 
-### Movement
+- Entering a tile costs 1 to 5.
+- The snake's body and tail are obstacles.
+- The snake cannot reverse or move diagonally.
+- The route is recalculated before every move.
+- If there is no path, the snake takes the cheapest safe move.
 
-The game uses grid-based movement with a fixed update interval for consistent gameplay regardless of frame rate.
-
-### Fruit Generation
-
-Fruit is spawned at a random unoccupied tile and cannot appear inside the snake's body.
-
-### Game Over Conditions
-
-The game ends when:
-
-- The snake collides with a wall.
-- The snake collides with itself.
-
-### Win Condition
-
-The player wins when the snake occupies every tile on the board.
-
-## Future Improvements
-
-- Score system
-- High score saving
-- Sound effects
-- Pause menu
-- Difficulty settings
-- Mobile controls
-- Animated transitions
-
-## Built With
-
-- C++
-- Raylib
+## Credits
+- [raylib](https://www.raylib.com)
+- Code written with help from Claude (Anthropic)
 
 ## License
-
 This project is licensed under the MIT License.
 
-Feel free to use, modify, and distribute the source code.
-```
-MIT License
-
-Copyright (c) 2026
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files...
-```
-
 ## Author
-
-Made by [Divine Manome]
+Made by Divine Manome
