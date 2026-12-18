@@ -1,6 +1,7 @@
 # AI-Powered Snake
 
-<img width="797" height="856" alt="Alogrithm Snake Game" src="https://github.com/user-attachments/assets/afcca3e5-f0b6-423b-a3e2-19fb114330ed" />
+<img width="797" height="855" alt="Alogrithm Snake Game 2" src="https://github.com/user-attachments/assets/190b918b-ce5c-4535-8c0e-99f8d27031e7" />
+
 
 A Snake game made in C++ with raylib, featuring a weighted grid and a temporary AI autopilot.
 
